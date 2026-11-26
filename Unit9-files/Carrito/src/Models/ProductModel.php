@@ -6,10 +6,7 @@ namespace Models;
 /** Usuarios de la aplicación. Sin base de datos: un array con forma de tabla. */
 class ProductModel
 {
-    private const PRODUCTOS = [
-        'Pepinillos'  => ['id' => 1, 'stock' => 'Ana'],
-        'Portatil' => ['id' => 2, 'stock' => 'Luis'],
-    ];
+    private const PRODUCTOS = [];
 
     public function findByProduct(string $articulo): ?array
     {
